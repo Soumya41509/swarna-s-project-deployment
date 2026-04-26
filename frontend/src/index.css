@@ -1,0 +1,15 @@
+@import "tailwindcss";
+.active hr{
+    display: block;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+@media (max-width:1024px){
+    .active p{
+        color: white;
+        background-color: #5f6fff;
+    }
+}
